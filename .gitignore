@@ -1,0 +1,10 @@
+target/
+logs/
+dbt_packages/
+.venv/
+venv/
+__pycache__/
+.env
+profiles.yml
+*.pem
+*.key

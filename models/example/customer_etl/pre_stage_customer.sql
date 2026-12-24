@@ -1,0 +1,7 @@
+
+{{ config(materialized='table') }}
+
+SELECT
+    *,
+    CURRENT_TIMESTAMP() AS INSERT_DATE
+FROM SNOWFLAKE_SAMPLE_DATA.TPCH_SF10.CUSTOMER
