@@ -13,7 +13,7 @@
 SELECT
     branch_id,
     ifsc_code,
-    branch_name,
+    branch,
     city,
     region_zone,
     branch_manager_id,
