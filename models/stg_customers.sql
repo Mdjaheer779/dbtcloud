@@ -1,6 +1,6 @@
 SELECT
     customer_id,
-    UPPER(customer_name) AS customer_name,
+    UPPER(customer_name) AS customer_nanak,
     UPPER(city) AS city,
     balance,
     status
