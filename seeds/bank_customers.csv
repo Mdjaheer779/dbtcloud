@@ -1,0 +1,6 @@
+customer_id,customer_name,city,balance,status
+101,Ahmed,Hyderabad,50000,ACTIVE
+102,Rahul,Mumbai,25000,ACTIVE
+103,Suresh,Bangalore,75000,ACTIVE
+104,Ravi,Chennai,10000,INACTIVE
+105,Arjun,Kurnool,90000,ACTIVE
