@@ -3,5 +3,5 @@ SELECT
     emp_name,
     department,
     salary,
-    {{ annual_salary('salary') }} AS annual_income
+    {{ annual_salary('salary') }} AS annual_money
 FROM {{ ref('employee_data') }}
